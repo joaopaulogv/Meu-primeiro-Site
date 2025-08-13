@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - João Paulo Guindani Veiga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>João Paulo Guindani Veiga</h1>
+    </header>
+
+    <!-- Apresentação -->
+    <section>
+        <h2>Sobre mim</h2>
+        <p>Me chamo João Paulo, meu apelido é JP, e esse é meu primeiro portfólio em formato de site!</p>
+    </section>
+   
+   
+
+    <!-- Lista de habilidades -->
+    <section>
+        <h2>Minhas habilidades</h2>
+        <ul>
+            <li>Aprendizado rápido</li>
+            <li>Trabalho em equipe</li>
+            <li>Lógica de Programação</li>
+            <li>Design Gráfico</li>
+        </ul>
+    </section>
+
+    <!-- Imagem -->
+    <section>
+        <h2>Foto/Avatar</h2>
+        <img src="lindooo.webp" alt="Foto de João Paulo" width="200">
+    </section>
+    <button onclick="altenarContato()">Mostrar/Ocultar Contato</button>
+    <button onclick="alternarfundo()">Trocar Tema</button>
+
+   
+    
+    <script>
+       function altenarContato(){
+           let Contato = document.getElementById("Contato")
+           Contato.classList.toggle("escondido")
+       }
+
+       function alternarfundo(){
+        document.body.classList.toggle("escuro")
+       }
+
+      </script>
+    <!-- Contato -->
+    <section id="Contato"> 
+        
+        <h2>Contato</h2>
+        <p>Você pode falar comigo através dos links abaixo:</p>
+        <ul>
+            <li><a href="mailto:joao_pg_veiga@estudante.sesisenai.org.br" class="email">E-mail</a></li>
+            <li><a href="https://instagram.com/joaopaulo.gveiga" target="_blank" class="instagram">Instagram</a></li>
+        </ul>
+    </section>
+   
+</body>
+</html>
